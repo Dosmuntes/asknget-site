@@ -1,0 +1,764 @@
+[
+ {
+  "fichier": "territoire-3.jpg",
+  "sujet": "territoire",
+  "legende": "Collines du Sud-Kivu, au-delà de Fizi",
+  "credit": "EdwinAlden.1995, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "territoire-2.jpg",
+  "sujet": "territoire",
+  "legende": "Kanyabayonga, Nord-Kivu",
+  "credit": "EdwinAlden.1995, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "territoire-1.jpg",
+  "sujet": "territoire",
+  "legende": "Le bassin du fleuve Congo vu de l'espace, 2009",
+  "credit": "European Space Agency, CC BY-SA 3.0 igo"
+ },
+ {
+  "fichier": "volcan-1.jpg",
+  "sujet": "volcan",
+  "legende": "Le lac de lave du Nyiragongo, parc des Virunga",
+  "credit": "Cai Tjeenk Willink (Caitjeenk), CC BY-SA 3.0"
+ },
+ {
+  "fichier": "volcan-2.jpg",
+  "sujet": "volcan",
+  "legende": "Le lac de lave du Nyiragongo, 2018",
+  "credit": "Matti Barthel, CC BY 3.0"
+ },
+ {
+  "fichier": "fleuve-1.jpg",
+  "sujet": "fleuve",
+  "legende": "Pirogues sur le fleuve Congo, à Kisangani",
+  "credit": "Lingabo, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "fleuve-2.jpg",
+  "sujet": "fleuve",
+  "legende": "Pirogues sur le fleuve Congo",
+  "credit": "Julien Harneis from Conakry, Guinea, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "fleuve-3.jpg",
+  "sujet": "fleuve",
+  "legende": "Les rives du fleuve Congo, à Kinshasa",
+  "credit": "Serein, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "foret-1.jpg",
+  "sujet": "foret",
+  "legende": "La forêt de l'Ituri",
+  "credit": "MONUSCO / Abel Kavanagh, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "foret-2.jpg",
+  "sujet": "foret",
+  "legende": "Une rivière dans la forêt de l'Ituri",
+  "credit": "MONUSCO, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "faune-1.jpg",
+  "sujet": "faune",
+  "legende": "Une mère bonobo et son petit, Lola ya Bonobo, Kinshasa",
+  "credit": "Christina Bergey, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "faune-2.jpg",
+  "sujet": "faune",
+  "legende": "Jeune gorille de montagne, parc des Virunga",
+  "credit": "Cai Tjeenk Willink, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "faune-3.jpg",
+  "sujet": "faune",
+  "legende": "Un okapi et son petit",
+  "credit": "Alan Eng from Brussels, Belgium, CC BY 2.0"
+ },
+ {
+  "fichier": "richesses-1.jpg",
+  "sujet": "richesses",
+  "legende": "La mine de Mutanda vue par satellite",
+  "credit": "INPE, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "richesses-2.jpg",
+  "sujet": "richesses",
+  "legende": "Dioptase de la mine de Kapata, à Kolwezi",
+  "credit": "Lech Darski, CC BY 4.0"
+ },
+ {
+  "fichier": "richesses-3.jpg",
+  "sujet": "richesses",
+  "legende": "Le barrage d'Inga, sur le fleuve Congo",
+  "credit": "Χρίστος Ιμμανοελ, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "richesses-4.jpg",
+  "sujet": "richesses",
+  "legende": "Le barrage d'Inga",
+  "credit": "Radio Okapi, CC BY 2.0"
+ },
+ {
+  "fichier": "constitution-1.jpg",
+  "sujet": "constitution",
+  "legende": "Le Sénat en séance, 22 janvier 2015",
+  "credit": "MONUSCO / John Bompengo, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "constitution-2.jpg",
+  "sujet": "constitution",
+  "legende": "Le Palais du Peuple, à Kinshasa",
+  "credit": "MONUSCO, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "royaumes-1.jpg",
+  "sujet": "royaumes",
+  "legende": "Mbanza Kongo, capitale du royaume Kongo. Gravure de 1745",
+  "credit": "Thomas Astley, domaine public"
+ },
+ {
+  "fichier": "royaumes-2.jpg",
+  "sujet": "royaumes",
+  "legende": "Masque Bwoom du royaume Kuba",
+  "credit": "Brooklyn Museum, CC BY 3.0"
+ },
+ {
+  "fichier": "dix-neuvieme-1.jpg",
+  "sujet": "dix-neuvieme",
+  "legende": "Tippo Tip, à droite, à Zanzibar, avant 1900",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "berlin-1.jpg",
+  "sujet": "berlin",
+  "legende": "La conférence de Berlin, 1884",
+  "credit": "Adalbert von Roessler, domaine public"
+ },
+ {
+  "fichier": "eic-1.jpg",
+  "sujet": "eic",
+  "legende": "Boma, vers 1900-1915",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "eic-2.jpg",
+  "sujet": "eic",
+  "legende": "Séchage du caoutchouc en forêt, au Kasaï, avant 1905",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "eic-3.jpg",
+  "sujet": "eic",
+  "legende": "Fonte du latex de caoutchouc près de Lusambo, avant 1905",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "congo-belge-1.jpg",
+  "sujet": "congo-belge",
+  "legende": "La Force publique entre à Élisabethville, de retour de Tabora, 1917",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "congo-belge-2.jpg",
+  "sujet": "congo-belge",
+  "legende": "Un pont du chemin de fer Matadi-Léopoldville",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "independantistes-1.jpg",
+  "sujet": "independantistes",
+  "legende": "Patrice Lumumba à Bruxelles, 26 janvier 1960",
+  "credit": "Harry Pot / Anefo, CC0"
+ },
+ {
+  "fichier": "independantistes-2.jpg",
+  "sujet": "independantistes",
+  "legende": "À la Table ronde de Bruxelles, 27 janvier 1960",
+  "credit": "Anefo, CC0"
+ },
+ {
+  "fichier": "independance-1.jpg",
+  "sujet": "independance",
+  "legende": "Des étudiants de Lovanium fêtent l'indépendance, 30 juin 1960",
+  "credit": "Freitas, domaine public"
+ },
+ {
+  "fichier": "crise-1.jpg",
+  "sujet": "crise",
+  "legende": "Le 34e bataillon irlandais de l'ONU au Congo, 1960",
+  "credit": "Irish Defence Forces, CC BY 2.0"
+ },
+ {
+  "fichier": "crise-2.jpg",
+  "sujet": "crise",
+  "legende": "Avions des Nations unies au Congo, janvier 1963",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "zaire-1.jpg",
+  "sujet": "zaire",
+  "legende": "Mobutu Sese Seko reçu à la Maison-Blanche par Richard Nixon, 1973",
+  "credit": "Jack Kightlinger, domaine public"
+ },
+ {
+  "fichier": "zaire-2.jpg",
+  "sujet": "zaire",
+  "legende": "La résidence présidentielle à Kinshasa, au temps du Zaïre",
+  "credit": "Office national du tourisme du Zaïre, domaine public"
+ },
+ {
+  "fichier": "ld-kabila-1.jpg",
+  "sujet": "ld-kabila",
+  "legende": "Réfugiés près de Sake, Zaïre, 1996",
+  "credit": "Auteur non indiqué, domaine public"
+ },
+ {
+  "fichier": "tshisekedi-1.jpg",
+  "sujet": "tshisekedi",
+  "legende": "Forum économique de Kinshasa, 4 mars 2023",
+  "credit": "Guylain Kipoke / Union européenne, CC BY 4.0"
+ },
+ {
+  "fichier": "tshisekedi-2.jpg",
+  "sujet": "tshisekedi",
+  "legende": "Une électrice vote, 20 décembre 2023",
+  "credit": "MONUSCO, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "aujourdhui-1.jpg",
+  "sujet": "aujourdhui",
+  "legende": "Kinshasa vue de Brazzaville, 2010",
+  "credit": "Karin Lakeman, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "aujourdhui-2.jpg",
+  "sujet": "aujourdhui",
+  "legende": "Goma, au bord du lac Kivu",
+  "credit": "Fiston bamela, CC BY 4.0"
+ },
+ {
+  "fichier": "prov-kinshasa.jpg",
+  "sujet": "Kinshasa",
+  "legende": "Le boulevard du 30 Juin, à Kinshasa, 2013",
+  "credit": "Antoine Moens de Hase, CC BY 2.0"
+ },
+ {
+  "fichier": "prov-kongo-central.jpg",
+  "sujet": "Kongo-Central",
+  "legende": "Matadi vue depuis Kintuadi, 2022",
+  "credit": "Shaloom Yave, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-kwango.jpg",
+  "sujet": "Kwango",
+  "legende": "Matari, territoire de Feshi, Kwango",
+  "credit": "Blaise-Pascal MUHEKA, CC0"
+ },
+ {
+  "fichier": "prov-kwilu.jpg",
+  "sujet": "Kwilu",
+  "legende": "Une rue de Kikwit, vers 1960",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "prov-mai-ndombe.jpg",
+  "sujet": "Mai-Ndombe",
+  "legende": "Le lac Mai-Ndombe (alors lac Léopold II), 1888",
+  "credit": "Alexandre Delcommune, domaine public"
+ },
+ {
+  "fichier": "prov-kasai.jpg",
+  "sujet": "Kasaï",
+  "legende": "Un pont à Tshikapa, 2024",
+  "credit": "Awinch1001, CC0"
+ },
+ {
+  "fichier": "prov-kasai-central.jpg",
+  "sujet": "Kasaï-Central",
+  "legende": "Kananga vue du ciel, 2012",
+  "credit": "MONUSCO/Myriam Asmani, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-kasai-oriental.jpg",
+  "sujet": "Kasaï-Oriental",
+  "legende": "Une rue de Mbuji-Mayi, 2025",
+  "credit": "Kitangaza.1953, CC0"
+ },
+ {
+  "fichier": "prov-lomami.jpg",
+  "sujet": "Lomami",
+  "legende": "La rivière Lomami",
+  "credit": "Christina Bergey, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-sankuru.jpg",
+  "sujet": "Sankuru",
+  "legende": "Falaises du Sankuru, carte postale du début du vingtième siècle",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "prov-maniema.jpg",
+  "sujet": "Maniema",
+  "legende": "Une rue de Kindu, 2009",
+  "credit": "Radio Okapi, CC BY 2.0"
+ },
+ {
+  "fichier": "prov-sud-kivu.jpg",
+  "sujet": "Sud-Kivu",
+  "legende": "Bukavu",
+  "credit": "EMMANRMS, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-nord-kivu.jpg",
+  "sujet": "Nord-Kivu",
+  "legende": "Goma, face au volcan Nyiragongo, 2022",
+  "credit": "Lydie maliki, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-ituri.jpg",
+  "sujet": "Ituri",
+  "legende": "Bunia vue du ciel, 2006",
+  "credit": "HokieRNB, domaine public"
+ },
+ {
+  "fichier": "prov-haut-uele.jpg",
+  "sujet": "Haut-Uele",
+  "legende": "Forêt près d'Isiro, 2011",
+  "credit": "Xander van der Burgt, CC BY 3.0"
+ },
+ {
+  "fichier": "prov-tshopo.jpg",
+  "sujet": "Tshopo",
+  "legende": "Le bord du fleuve à Kisangani, 2006",
+  "credit": "Julien Harneis, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-nord-ubangi.jpg",
+  "sujet": "Nord-Ubangi",
+  "legende": "L'aéroport de Gbadolite, 2015",
+  "credit": "MONUSCO, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-mongala.jpg",
+  "sujet": "Mongala",
+  "legende": "Porteurs de bois à Lisala, vers 1901",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "prov-equateur.jpg",
+  "sujet": "Équateur",
+  "legende": "Un bateau sur le fleuve Congo, à Mbandaka, 2022",
+  "credit": "Coginta, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-tshuapa.jpg",
+  "sujet": "Tshuapa",
+  "legende": "Le territoire de Boende vu du ciel, 2014",
+  "credit": "MONUSCO, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-tanganyika.jpg",
+  "sujet": "Tanganyika",
+  "legende": "Le marché de Kalemie, 2012",
+  "credit": "Orrling, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-lualaba.jpg",
+  "sujet": "Lualaba",
+  "legende": "La mine de Kamoto, à Kolwezi",
+  "credit": "Martin Tuchscherer, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-haut-katanga.jpg",
+  "sujet": "Haut-Katanga",
+  "legende": "Le centre de Lubumbashi, 2006",
+  "credit": "Oasisk., CC BY 2.5"
+ },
+ {
+  "fichier": "j-kabila-1.jpg",
+  "sujet": "j-kabila",
+  "legende": "Le matériel électoral arrive à Kinshasa, septembre 2011",
+  "credit": "MONUSCO, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "diamant-1.jpg",
+  "sujet": "diamant",
+  "legende": "Un diamant brut, tel qu’il sort de terre (cristal de Russie)",
+  "credit": "James St. John, CC BY 2.0"
+ },
+ {
+  "fichier": "diamant-2.jpg",
+  "sujet": "diamant",
+  "legende": "Des diamants bruts (États-Unis)",
+  "credit": "James St. John, CC BY 2.0"
+ },
+ {
+  "fichier": "diamant-3.jpg",
+  "sujet": "diamant",
+  "legende": "Un collier de diamants bruts, non taillés",
+  "credit": "W.carter, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "cobalt-1.jpg",
+  "sujet": "cobalt",
+  "legende": "Minerai de cobalt du Congo (hétérogénite)",
+  "credit": "Vassil, CC0"
+ },
+ {
+  "fichier": "cobalt-2.jpg",
+  "sujet": "cobalt",
+  "legende": "La mine de Mutanda, au Lualaba, vue de l’espace",
+  "credit": "Coordenação-Geral de Observação da Terra/INPE, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "cuivre-1.jpg",
+  "sujet": "cuivre",
+  "legende": "Malachite de Kolwezi : le minerai de cuivre",
+  "credit": "Didier Descouens, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "cuivre-2.jpg",
+  "sujet": "cuivre",
+  "legende": "Malachite du Katanga, coupée et polie",
+  "credit": "Tony Hisgett, CC BY 2.0"
+ },
+ {
+  "fichier": "or-1.jpg",
+  "sujet": "or",
+  "legende": "Une pépite d’or",
+  "credit": "James St. John, CC BY 2.0"
+ },
+ {
+  "fichier": "coltan-1.jpg",
+  "sujet": "coltan",
+  "legende": "La mine de coltan de Rubaya, au Nord-Kivu, 2014",
+  "credit": "MONUSCO Photos, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "etain-1.jpg",
+  "sujet": "etain",
+  "legende": "Cassitérite, le minerai d’étain",
+  "credit": "Koreller, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "lithium-1.jpg",
+  "sujet": "lithium",
+  "legende": "Spodumène, le minerai de lithium",
+  "credit": "Shannon Heinle, CC0"
+ },
+ {
+  "fichier": "lithium-2.jpg",
+  "sujet": "lithium",
+  "legende": "Manono, au Tanganyika, vue du ciel",
+  "credit": "Tom Skrinar, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "uranium-1.jpg",
+  "sujet": "uranium",
+  "legende": "Minerai d’uranium de Shinkolobwe",
+  "credit": "AstroErrante, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "petrole-1.jpg",
+  "sujet": "petrole",
+  "legende": "Une pompe à pétrole (États-Unis)",
+  "credit": "Quintin Soloviev, CC BY 4.0"
+ },
+ {
+  "fichier": "manganese-1.jpg",
+  "sujet": "manganese",
+  "legende": "Minerai de manganèse (Afrique du Sud)",
+  "credit": "James St. John, CC BY 2.0"
+ },
+ {
+  "fichier": "agriculture-1.jpg",
+  "sujet": "agriculture",
+  "legende": "Un champ de manioc en RDC",
+  "credit": "Alain Mukeba, USAID, domaine public"
+ },
+ {
+  "fichier": "agriculture-2.jpg",
+  "sujet": "agriculture",
+  "legende": "Des cabosses de cacao (Côte d’Ivoire)",
+  "credit": "Milequem Diarassouba, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "peche-1.jpg",
+  "sujet": "peche",
+  "legende": "Les pêcheurs Wagenia, près de Kisangani",
+  "credit": "Ad Meskens, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "peche-2.jpg",
+  "sujet": "peche",
+  "legende": "Pêche sur le lac Kivu",
+  "credit": "Doltography, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "energie-1.jpg",
+  "sujet": "energie",
+  "legende": "Le barrage d’Inga I",
+  "credit": "Alaindg, CC BY 2.5"
+ },
+ {
+  "fichier": "energie-2.jpg",
+  "sujet": "energie",
+  "legende": "Le barrage d’Inga",
+  "credit": "Radio Okapi, CC BY 2.0"
+ },
+ {
+  "fichier": "bois-1.jpg",
+  "sujet": "bois",
+  "legende": "Des afrormosias dans une réserve de la RDC, 2023",
+  "credit": "VALENTIN NVJ, CC BY 4.0"
+ },
+ {
+  "fichier": "bois-2.jpg",
+  "sujet": "bois",
+  "legende": "Le bois de wengé, tranché en placage",
+  "credit": "Philipp Zinger, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "bois-3.jpg",
+  "sujet": "bois",
+  "legende": "Des grumes sur la route (Congo-Brazzaville), 2019",
+  "credit": "Boussou Gaston, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-sud-ubangi.jpg",
+  "sujet": "Sud-Ubangi",
+  "legende": "Zongo, au bord de l’Ubangi, 1985",
+  "credit": "Jeanmarteauenbois, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-bas-uele.jpg",
+  "sujet": "Bas-Uele",
+  "legende": "L’église de Buta, carte postale ancienne",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "prov-haut-lomami.jpg",
+  "sujet": "Haut-Lomami",
+  "legende": "Une rue de Luena, 2011",
+  "credit": "T. Thielemans, CC BY 3.0"
+ },
+ {
+  "fichier": "prov-kinshasa-2.jpg",
+  "sujet": "Kinshasa",
+  "legende": "Le boulevard du 30 Juin, à Kinshasa, 2009",
+  "credit": "Moyogo, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-kongo-central-2.jpg",
+  "sujet": "Kongo-Central",
+  "legende": "Le pont Maréchal, à Matadi, 2010",
+  "credit": "3nigma, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-kongo-central-3.jpg",
+  "sujet": "Kongo-Central",
+  "legende": "L’église de Boma",
+  "credit": "Mikebrown7, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-kwilu-2.jpg",
+  "sujet": "Kwilu",
+  "legende": "Le centre de Bandundu vu du ciel, 2007",
+  "credit": "Radio Okapi, CC BY 2.0"
+ },
+ {
+  "fichier": "prov-kasai-2.jpg",
+  "sujet": "Kasaï",
+  "legende": "Le marché de la Réconciliation, à Tshikapa, 2024",
+  "credit": "Awinch1001, CC0"
+ },
+ {
+  "fichier": "prov-kasai-3.jpg",
+  "sujet": "Kasaï",
+  "legende": "Le pont sur la rivière Kasaï, à Tshikapa, 2022",
+  "credit": "Johnstanbul, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-kasai-central-2.jpg",
+  "sujet": "Kasaï-Central",
+  "legende": "Un quartier de Kananga, 2013",
+  "credit": "Cedrick ngalula, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-kasai-oriental-2.jpg",
+  "sujet": "Kasaï-Oriental",
+  "legende": "L’aéroport de Mbuji-Mayi, 2011",
+  "credit": "MONUSCO/Myriam Asmani, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-sankuru-2.jpg",
+  "sujet": "Sankuru",
+  "legende": "Un bâtiment de Lodja, 2012",
+  "credit": "Ivar Leidus, CC BY-SA 3.0 ee"
+ },
+ {
+  "fichier": "prov-maniema-2.jpg",
+  "sujet": "Maniema",
+  "legende": "La place du Monument, à Kindu, 2009",
+  "credit": "Radio Okapi, CC BY 2.0"
+ },
+ {
+  "fichier": "prov-maniema-3.jpg",
+  "sujet": "Maniema",
+  "legende": "Le port de Kindu, 2009",
+  "credit": "Radio Okapi, CC BY 2.0"
+ },
+ {
+  "fichier": "prov-sud-kivu-2.jpg",
+  "sujet": "Sud-Kivu",
+  "legende": "Bukavu, 2021",
+  "credit": "EdwinAlden.1995, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-sud-kivu-3.jpg",
+  "sujet": "Sud-Kivu",
+  "legende": "Une chute d’eau dans le parc de Kahuzi-Biega, 2017",
+  "credit": "Forest Service, USDA, domaine public"
+ },
+ {
+  "fichier": "prov-nord-kivu-2.jpg",
+  "sujet": "Nord-Kivu",
+  "legende": "Goma et le volcan Nyiragongo, 2015",
+  "credit": "MONUSCO Photos, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-nord-kivu-3.jpg",
+  "sujet": "Nord-Kivu",
+  "legende": "La rue principale de Butembo, 2007",
+  "credit": "Glooh, CC BY 3.0"
+ },
+ {
+  "fichier": "prov-nord-kivu-4.jpg",
+  "sujet": "Nord-Kivu",
+  "legende": "Butembo, 2016",
+  "credit": "Gavin Finnegan, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-haut-uele-2.jpg",
+  "sujet": "Haut-Uele",
+  "legende": "Une girafe dans le parc de la Garamba, 2018",
+  "credit": "Matthew Luizza, U.S. Fish and Wildlife Service, domaine public"
+ },
+ {
+  "fichier": "prov-tshopo-2.jpg",
+  "sujet": "Tshopo",
+  "legende": "La cathédrale de Kisangani, 2025",
+  "credit": "Fiston bamela, CC0"
+ },
+ {
+  "fichier": "prov-tshopo-3.jpg",
+  "sujet": "Tshopo",
+  "legende": "Les chutes Wagenia, 2023",
+  "credit": "Sneedicture, CC BY 4.0"
+ },
+ {
+  "fichier": "prov-equateur-2.jpg",
+  "sujet": "Équateur",
+  "legende": "La cathédrale de Mbandaka, 2013",
+  "credit": "Francis Hannaway, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-haut-katanga-2.jpg",
+  "sujet": "Haut-Katanga",
+  "legende": "Une place de Lubumbashi, 2011",
+  "credit": "T. Thielemans, CC BY 3.0"
+ },
+ {
+  "fichier": "prov-haut-katanga-3.jpg",
+  "sujet": "Haut-Katanga",
+  "legende": "Le musée national de Lubumbashi, 2007",
+  "credit": "Mike Rosenberg, CC BY 2.0"
+ },
+ {
+  "fichier": "prov-mai-ndombe-2.jpg",
+  "sujet": "Mai-Ndombe",
+  "legende": "Un campement dans la forêt du Mai-Ndombe, 2021",
+  "credit": "Lasio id, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-mai-ndombe-3.jpg",
+  "sujet": "Mai-Ndombe",
+  "legende": "Matin de brume sur un campement du Mai-Ndombe, 2021",
+  "credit": "Lasio id, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-kwango-2.jpg",
+  "sujet": "Kwango",
+  "legende": "L’église de Matari, territoire de Feshi, 2025",
+  "credit": "Blaise-Pascal MUHEKA, CC0"
+ },
+ {
+  "fichier": "prov-ituri-2.jpg",
+  "sujet": "Ituri",
+  "legende": "La rivière Epulu, dans la réserve de faune à okapis",
+  "credit": "J. Doremus, domaine public"
+ },
+ {
+  "fichier": "prov-bas-uele-2.jpg",
+  "sujet": "Bas-Uele",
+  "legende": "Le pont sur la rivière Rubi, 2016",
+  "credit": "Iyongi, CC0"
+ },
+ {
+  "fichier": "prov-mongala-2.jpg",
+  "sujet": "Mongala",
+  "legende": "Un monument de Bumba, 2018",
+  "credit": "Bienvenu AMBWA, CC BY-SA 4.0"
+ },
+ {
+  "fichier": "prov-mongala-3.jpg",
+  "sujet": "Mongala",
+  "legende": "Le poste de Bumba, vers 1900",
+  "credit": "Auteur inconnu, domaine public"
+ },
+ {
+  "fichier": "prov-sud-ubangi-2.jpg",
+  "sujet": "Sud-Ubangi",
+  "legende": "Un village au bord de l’Ubangi, au sud de Libenge, vers 1911",
+  "credit": "Internet Archive Book Images, sans restriction connue"
+ },
+ {
+  "fichier": "prov-tanganyika-2.jpg",
+  "sujet": "Tanganyika",
+  "legende": "Le lac Tanganyika vu des collines du Congo, 2012",
+  "credit": "Orrling, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-tanganyika-3.jpg",
+  "sujet": "Tanganyika",
+  "legende": "Un bateau arrive à Kalemie, 2011",
+  "credit": "Orrling, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-tanganyika-4.jpg",
+  "sujet": "Tanganyika",
+  "legende": "Le poisson du lac au marché de Kalemie, 2012",
+  "credit": "Orrling, CC BY-SA 3.0"
+ },
+ {
+  "fichier": "prov-tanganyika-5.jpg",
+  "sujet": "Tanganyika",
+  "legende": "Manono vue du ciel, 2010",
+  "credit": "Tom Skrinar, CC BY-SA 2.0"
+ },
+ {
+  "fichier": "prov-haut-lomami-2.jpg",
+  "sujet": "Haut-Lomami",
+  "legende": "La base aérienne de Kamina, début des années 1960",
+  "credit": "Armée de l’air suédoise, domaine public"
+ },
+ {
+  "fichier": "prov-lualaba-2.jpg",
+  "sujet": "Lualaba",
+  "legende": "Les terrils des mines de Kolwezi",
+  "credit": "Martin Tuchscherer, CC BY-SA 3.0"
+ }
+]
